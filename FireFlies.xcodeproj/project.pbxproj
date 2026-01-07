@@ -24,25 +24,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		568054EC2F091B6C00108A68 /* Practice Metal Shader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Practice Metal Shader.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		568054F92F091B6D00108A68 /* Practice Metal ShaderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Practice Metal ShaderTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		568055032F091B6D00108A68 /* Practice Metal ShaderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Practice Metal ShaderUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		568054EC2F091B6C00108A68 /* FireFlies.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FireFlies.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		568054F92F091B6D00108A68 /* FireFliesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FireFliesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		568055032F091B6D00108A68 /* FireFliesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FireFliesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		568054EE2F091B6C00108A68 /* Practice Metal Shader */ = {
+		568054EE2F091B6C00108A68 /* FireFlies */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Practice Metal Shader";
-			sourceTree = "<group>";
-		};
-		568054FC2F091B6D00108A68 /* Practice Metal ShaderTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Practice Metal ShaderTests";
-			sourceTree = "<group>";
-		};
-		568055062F091B6D00108A68 /* Practice Metal ShaderUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Practice Metal ShaderUITests";
+			path = FireFlies;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +65,7 @@
 		568054E32F091B6C00108A68 = {
 			isa = PBXGroup;
 			children = (
-				568054EE2F091B6C00108A68 /* Practice Metal Shader */,
-				568054FC2F091B6D00108A68 /* Practice Metal ShaderTests */,
-				568055062F091B6D00108A68 /* Practice Metal ShaderUITests */,
+				568054EE2F091B6C00108A68 /* FireFlies */,
 				568054ED2F091B6C00108A68 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +73,9 @@
 		568054ED2F091B6C00108A68 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				568054EC2F091B6C00108A68 /* Practice Metal Shader.app */,
-				568054F92F091B6D00108A68 /* Practice Metal ShaderTests.xctest */,
-				568055032F091B6D00108A68 /* Practice Metal ShaderUITests.xctest */,
+				568054EC2F091B6C00108A68 /* FireFlies.app */,
+				568054F92F091B6D00108A68 /* FireFliesTests.xctest */,
+				568055032F091B6D00108A68 /* FireFliesUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +83,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		568054EB2F091B6C00108A68 /* Practice Metal Shader */ = {
+		568054EB2F091B6C00108A68 /* FireFlies */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5680550D2F091B6D00108A68 /* Build configuration list for PBXNativeTarget "Practice Metal Shader" */;
+			buildConfigurationList = 5680550D2F091B6D00108A68 /* Build configuration list for PBXNativeTarget "FireFlies" */;
 			buildPhases = (
 				568054E82F091B6C00108A68 /* Sources */,
 				568054E92F091B6C00108A68 /* Frameworks */,
@@ -108,18 +96,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				568054EE2F091B6C00108A68 /* Practice Metal Shader */,
+				568054EE2F091B6C00108A68 /* FireFlies */,
 			);
-			name = "Practice Metal Shader";
+			name = FireFlies;
 			packageProductDependencies = (
 			);
 			productName = "Practice Metal Shader";
-			productReference = 568054EC2F091B6C00108A68 /* Practice Metal Shader.app */;
+			productReference = 568054EC2F091B6C00108A68 /* FireFlies.app */;
 			productType = "com.apple.product-type.application";
 		};
-		568054F82F091B6D00108A68 /* Practice Metal ShaderTests */ = {
+		568054F82F091B6D00108A68 /* FireFliesTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 568055102F091B6D00108A68 /* Build configuration list for PBXNativeTarget "Practice Metal ShaderTests" */;
+			buildConfigurationList = 568055102F091B6D00108A68 /* Build configuration list for PBXNativeTarget "FireFliesTests" */;
 			buildPhases = (
 				568054F52F091B6D00108A68 /* Sources */,
 				568054F62F091B6D00108A68 /* Frameworks */,
@@ -130,19 +118,16 @@
 			dependencies = (
 				568054FB2F091B6D00108A68 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				568054FC2F091B6D00108A68 /* Practice Metal ShaderTests */,
-			);
-			name = "Practice Metal ShaderTests";
+			name = FireFliesTests;
 			packageProductDependencies = (
 			);
 			productName = "Practice Metal ShaderTests";
-			productReference = 568054F92F091B6D00108A68 /* Practice Metal ShaderTests.xctest */;
+			productReference = 568054F92F091B6D00108A68 /* FireFliesTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		568055022F091B6D00108A68 /* Practice Metal ShaderUITests */ = {
+		568055022F091B6D00108A68 /* FireFliesUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 568055132F091B6D00108A68 /* Build configuration list for PBXNativeTarget "Practice Metal ShaderUITests" */;
+			buildConfigurationList = 568055132F091B6D00108A68 /* Build configuration list for PBXNativeTarget "FireFliesUITests" */;
 			buildPhases = (
 				568054FF2F091B6D00108A68 /* Sources */,
 				568055002F091B6D00108A68 /* Frameworks */,
@@ -153,14 +138,11 @@
 			dependencies = (
 				568055052F091B6D00108A68 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				568055062F091B6D00108A68 /* Practice Metal ShaderUITests */,
-			);
-			name = "Practice Metal ShaderUITests";
+			name = FireFliesUITests;
 			packageProductDependencies = (
 			);
 			productName = "Practice Metal ShaderUITests";
-			productReference = 568055032F091B6D00108A68 /* Practice Metal ShaderUITests.xctest */;
+			productReference = 568055032F091B6D00108A68 /* FireFliesUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +168,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 568054E72F091B6C00108A68 /* Build configuration list for PBXProject "Practice Metal Shader" */;
+			buildConfigurationList = 568054E72F091B6C00108A68 /* Build configuration list for PBXProject "FireFlies" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +182,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				568054EB2F091B6C00108A68 /* Practice Metal Shader */,
-				568054F82F091B6D00108A68 /* Practice Metal ShaderTests */,
-				568055022F091B6D00108A68 /* Practice Metal ShaderUITests */,
+				568054EB2F091B6C00108A68 /* FireFlies */,
+				568054F82F091B6D00108A68 /* FireFliesTests */,
+				568055022F091B6D00108A68 /* FireFliesUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +240,12 @@
 /* Begin PBXTargetDependency section */
 		568054FB2F091B6D00108A68 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 568054EB2F091B6C00108A68 /* Practice Metal Shader */;
+			target = 568054EB2F091B6C00108A68 /* FireFlies */;
 			targetProxy = 568054FA2F091B6D00108A68 /* PBXContainerItemProxy */;
 		};
 		568055052F091B6D00108A68 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 568054EB2F091B6C00108A68 /* Practice Metal Shader */;
+			target = 568054EB2F091B6C00108A68 /* FireFlies */;
 			targetProxy = 568055042F091B6D00108A68 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -467,7 +449,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Practice Metal Shader.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Practice Metal Shader";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FireFlies.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FireFlies";
 			};
 			name = Debug;
 		};
@@ -488,7 +470,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Practice Metal Shader.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Practice Metal Shader";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FireFlies.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FireFlies";
 			};
 			name = Release;
 		};
@@ -533,7 +515,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		568054E72F091B6C00108A68 /* Build configuration list for PBXProject "Practice Metal Shader" */ = {
+		568054E72F091B6C00108A68 /* Build configuration list for PBXProject "FireFlies" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5680550B2F091B6D00108A68 /* Debug */,
@@ -542,7 +524,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5680550D2F091B6D00108A68 /* Build configuration list for PBXNativeTarget "Practice Metal Shader" */ = {
+		5680550D2F091B6D00108A68 /* Build configuration list for PBXNativeTarget "FireFlies" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5680550E2F091B6D00108A68 /* Debug */,
@@ -551,7 +533,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		568055102F091B6D00108A68 /* Build configuration list for PBXNativeTarget "Practice Metal ShaderTests" */ = {
+		568055102F091B6D00108A68 /* Build configuration list for PBXNativeTarget "FireFliesTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				568055112F091B6D00108A68 /* Debug */,
@@ -560,7 +542,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		568055132F091B6D00108A68 /* Build configuration list for PBXNativeTarget "Practice Metal ShaderUITests" */ = {
+		568055132F091B6D00108A68 /* Build configuration list for PBXNativeTarget "FireFliesUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				568055142F091B6D00108A68 /* Debug */,

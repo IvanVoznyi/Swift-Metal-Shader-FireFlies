@@ -1,6 +1,6 @@
 //
-//  Practice_Metal_ShaderApp.swift
-//  Practice Metal Shader
+//  FireFliesApp.swift
+//  FireFlies
 //
 //  Created by Ivan Voznyi on 1/3/26.
 //
@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct Practice_Metal_ShaderApp: App {
+struct FireFliesApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
